@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Git Commands Demo</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    padding:40px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    color:#24292e;
+    margin-bottom:40px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+h2{
+    color:#0d6efd;
+    margin-bottom:10px;
+}
+
+p{
+    margin:15px 0;
+    line-height:1.7;
+}
+
+pre{
+    background:#272822;
+    color:#f8f8f2;
+    padding:15px;
+    border-radius:8px;
+    overflow:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:left;
+}
+
+th{
+    background:#0d6efd;
+    color:white;
+}
+
+.footer{
+    text-align:center;
+    margin-top:30px;
+    color:gray;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>Git Commands Demo</h1>
+
+<div class="card">
+<h2>Git Pull</h2>
+
+<p><strong>Definition:</strong> Downloads the latest changes from the remote repository and immediately merges them into your current branch.</p>
+
+<pre>
+git pull origin main
+</pre>
+
+<p><strong>Use Case:</strong> When you want to update your project quickly.</p>
+</div>
+
+<div class="card">
+<h2>Git Fetch</h2>
+
+<p><strong>Definition:</strong> Downloads the latest changes from the remote repository without merging them.</p>
+
+<pre>
+git fetch origin
+</pre>
+
+<p><strong>Use Case:</strong> Review changes before merging them.</p>
+
+</div>
+
+<div class="card">
+<h2>Git Config --system</h2>
+
+<p><strong>Definition:</strong> Applies Git settings to every user on the computer.</p>
+
+<pre>
+git config --system core.editor "code --wait"
+</pre>
+
+</div>
+
+<div class="card">
+<h2>Git Config --global</h2>
+
+<p><strong>Definition:</strong> Applies Git settings to the current user for all repositories.</p>
+
+<pre>
+git config --global user.name "Sachin Teenwal"
+git config --global user.email "sachin@example.com"
+</pre>
+
+</div>
+
+<div class="card">
+<h2>Git Config --local</h2>
+
+<p><strong>Definition:</strong> Applies Git settings only to the current repository.</p>
+
+<pre>
+git config --local user.name "Project User"
+</pre>
+
+</div>
+
+<div class="card">
+
+<h2>Git Fetch vs Git Pull</h2>
+
+<table>
+
+<tr>
+<th>Feature</th>
+<th>Git Fetch</th>
+<th>Git Pull</th>
+</tr>
+
+<tr>
+<td>Downloads Changes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+
+<tr>
+<td>Merges Automatically</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+
+<tr>
+<td>Safe to Review Changes</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>May Cause Merge Conflicts</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>Git Configuration Levels</h2>
+
+<table>
+
+<tr>
+<th>Option</th>
+<th>Scope</th>
+<th>Configuration File</th>
+</tr>
+
+<tr>
+<td>--system</td>
+<td>All Users</td>
+<td>System Git Config</td>
+</tr>
+
+<tr>
+<td>--global</td>
+<td>Current User</td>
+<td>~/.gitconfig</td>
+</tr>
+
+<tr>
+<td>--local</td>
+<td>Current Repository</td>
+<td>.git/config</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="footer">
+<h3>Git Learning Demo</h3>
+<p>Created for Practice & Learning</p>
+</div>
+
+</div>
+
+</body>
+</html>
